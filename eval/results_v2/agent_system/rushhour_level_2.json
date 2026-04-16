@@ -1,0 +1,1625 @@
+{
+  "experiment": "agent_system",
+  "task": "rushhour",
+  "level": 2,
+  "model": "gemini-3.1-flash-image-preview",
+  "completed": [
+    "puzzle_0001",
+    "puzzle_0003",
+    "puzzle_0004",
+    "puzzle_0006",
+    "puzzle_0005",
+    "puzzle_0002",
+    "puzzle_0007",
+    "puzzle_0008",
+    "puzzle_0011",
+    "puzzle_0009",
+    "puzzle_0013",
+    "puzzle_0014",
+    "puzzle_0012",
+    "puzzle_0015",
+    "puzzle_0010",
+    "puzzle_0016",
+    "puzzle_0017",
+    "puzzle_0020",
+    "puzzle_0018",
+    "puzzle_0021",
+    "puzzle_0019",
+    "puzzle_0022",
+    "puzzle_0023",
+    "puzzle_0027",
+    "puzzle_0025",
+    "puzzle_0024",
+    "puzzle_0026",
+    "puzzle_0030",
+    "puzzle_0028",
+    "puzzle_0029",
+    "puzzle_0032",
+    "puzzle_0031",
+    "puzzle_0034",
+    "puzzle_0035",
+    "puzzle_0033",
+    "puzzle_0036",
+    "puzzle_0037",
+    "puzzle_0039",
+    "puzzle_0038",
+    "puzzle_0040",
+    "puzzle_0041",
+    "puzzle_0043",
+    "puzzle_0042",
+    "puzzle_0044",
+    "puzzle_0045",
+    "puzzle_0047",
+    "puzzle_0048",
+    "puzzle_0046",
+    "puzzle_0049",
+    "puzzle_0050"
+  ],
+  "results": {
+    "puzzle_0001": {
+      "puzzle_id": "puzzle_0001",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 158.7,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0003": {
+      "puzzle_id": "puzzle_0003",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 209.6,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0004": {
+      "puzzle_id": "puzzle_0004",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 336.3,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0006": {
+      "puzzle_id": "puzzle_0006",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 241.8,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0005": {
+      "puzzle_id": "puzzle_0005",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, B forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "B",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 315.8,
+      "prefix_match_length": 0,
+      "predicted_length": 3,
+      "ground_truth_length": 2
+    },
+    "puzzle_0002": {
+      "puzzle_id": "puzzle_0002",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 486.6,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0007": {
+      "puzzle_id": "puzzle_0007",
+      "success": true,
+      "raw_answer": "{\"answer\": \"C backward, R forward\"}",
+      "predicted": [
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 215.0,
+      "prefix_match_length": 1,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0008": {
+      "puzzle_id": "puzzle_0008",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 242.1,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0011": {
+      "puzzle_id": "puzzle_0011",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 212.4,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0009": {
+      "puzzle_id": "puzzle_0009",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 350.4,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0013": {
+      "puzzle_id": "puzzle_0013",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 212.3,
+      "prefix_match_length": 1,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0014": {
+      "puzzle_id": "puzzle_0014",
+      "success": true,
+      "raw_answer": "{\"answer\": \"C backward, R forward\"}",
+      "predicted": [
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 155.4,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0012": {
+      "puzzle_id": "puzzle_0012",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, B backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 392.5,
+      "prefix_match_length": 0,
+      "predicted_length": 3,
+      "ground_truth_length": 2
+    },
+    "puzzle_0015": {
+      "puzzle_id": "puzzle_0015",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 143.2,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0010": {
+      "puzzle_id": "puzzle_0010",
+      "success": true,
+      "raw_answer": "{\"answer\": \"B backward, A backward, C backward, R forward\"}",
+      "predicted": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 733.3,
+      "prefix_match_length": 0,
+      "predicted_length": 4,
+      "ground_truth_length": 2
+    },
+    "puzzle_0016": {
+      "puzzle_id": "puzzle_0016",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, B forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "B",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 356.7,
+      "prefix_match_length": 0,
+      "predicted_length": 3,
+      "ground_truth_length": 2
+    },
+    "puzzle_0017": {
+      "puzzle_id": "puzzle_0017",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 265.8,
+      "prefix_match_length": 1,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0020": {
+      "puzzle_id": "puzzle_0020",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 102.7,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0018": {
+      "puzzle_id": "puzzle_0018",
+      "success": true,
+      "raw_answer": "{\"answer\": \"B backward, R forward\"}",
+      "predicted": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 374.4,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0021": {
+      "puzzle_id": "puzzle_0021",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 175.8,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0019": {
+      "puzzle_id": "puzzle_0019",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 346.0,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0022": {
+      "puzzle_id": "puzzle_0022",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 140.4,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0023": {
+      "puzzle_id": "puzzle_0023",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 206.5,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0027": {
+      "puzzle_id": "puzzle_0027",
+      "success": true,
+      "raw_answer": "{\"answer\": \"B backward, R forward\"}",
+      "predicted": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 57.7,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0025": {
+      "puzzle_id": "puzzle_0025",
+      "success": true,
+      "raw_answer": "{\"answer\": \"C forward, A forward, R forward\"}",
+      "predicted": [
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 212.8,
+      "prefix_match_length": 0,
+      "predicted_length": 3,
+      "ground_truth_length": 2
+    },
+    "puzzle_0024": {
+      "puzzle_id": "puzzle_0024",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 340.5,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0026": {
+      "puzzle_id": "puzzle_0026",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 393.1,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0028": {
+      "puzzle_id": "puzzle_0028",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 94.1,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0031": {
+      "puzzle_id": "puzzle_0031",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, B backward, C backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 389.8,
+      "prefix_match_length": 0,
+      "predicted_length": 4,
+      "ground_truth_length": 2
+    },
+    "puzzle_0032": {
+      "puzzle_id": "puzzle_0032",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 225.2,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0034": {
+      "puzzle_id": "puzzle_0034",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 52.2,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0035": {
+      "puzzle_id": "puzzle_0035",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 87.4,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0036": {
+      "puzzle_id": "puzzle_0036",
+      "success": true,
+      "raw_answer": "{\"answer\": \"C forward, R forward\"}",
+      "predicted": [
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 214.9,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0037": {
+      "puzzle_id": "puzzle_0037",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 132.7,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0029": {
+      "puzzle_id": "puzzle_0029",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, B backward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 232.0,
+      "prefix_match_length": 0,
+      "predicted_length": 3,
+      "ground_truth_length": 2
+    },
+    "puzzle_0039": {
+      "puzzle_id": "puzzle_0039",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 416.1,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0040": {
+      "puzzle_id": "puzzle_0040",
+      "success": true,
+      "raw_answer": "{\"answer\": \"C forward, B forward, R forward\"}",
+      "predicted": [
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "B",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 217.2,
+      "prefix_match_length": 1,
+      "predicted_length": 3,
+      "ground_truth_length": 2
+    },
+    "puzzle_0041": {
+      "puzzle_id": "puzzle_0041",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 98.0,
+      "prefix_match_length": 1,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0042": {
+      "puzzle_id": "puzzle_0042",
+      "success": true,
+      "raw_answer": "{\"answer\": \"B backward, C forward, R forward\"}",
+      "predicted": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 250.8,
+      "prefix_match_length": 1,
+      "predicted_length": 3,
+      "ground_truth_length": 2
+    },
+    "puzzle_0043": {
+      "puzzle_id": "puzzle_0043",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 121.1,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0044": {
+      "puzzle_id": "puzzle_0044",
+      "success": true,
+      "raw_answer": "{\"answer\": \"C forward, R backward\"}",
+      "predicted": [
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 168.5,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0045": {
+      "puzzle_id": "puzzle_0045",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 109.6,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0046": {
+      "puzzle_id": "puzzle_0046",
+      "success": true,
+      "raw_answer": "{\"answer\": \"B forward, C backward, A backward, R forward\"}",
+      "predicted": [
+        [
+          "B",
+          "forward"
+        ],
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 288.0,
+      "prefix_match_length": 0,
+      "predicted_length": 4,
+      "ground_truth_length": 2
+    },
+    "puzzle_0047": {
+      "puzzle_id": "puzzle_0047",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 123.5,
+      "prefix_match_length": 1,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0048": {
+      "puzzle_id": "puzzle_0048",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 136.3,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0049": {
+      "puzzle_id": "puzzle_0049",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A forward, R backward\"}",
+      "predicted": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 92.1,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0050": {
+      "puzzle_id": "puzzle_0050",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 143.2,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0033": {
+      "puzzle_id": "puzzle_0033",
+      "success": true,
+      "raw_answer": "{\"answer\": \"C backward, R backward\"}",
+      "predicted": [
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "C",
+          "forward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 341.7,
+      "prefix_match_length": 0,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0030": {
+      "puzzle_id": "puzzle_0030",
+      "success": true,
+      "raw_answer": "{\"answer\": \"A backward, R forward\"}",
+      "predicted": [
+        [
+          "A",
+          "backward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "A",
+          "any"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "exact_match": true,
+      "elapsed_seconds": 593.2,
+      "prefix_match_length": 2,
+      "predicted_length": 2,
+      "ground_truth_length": 2
+    },
+    "puzzle_0038": {
+      "puzzle_id": "puzzle_0038",
+      "success": true,
+      "raw_answer": "{\"answer\": \"B forward, C backward, A forward, R forward\"}",
+      "predicted": [
+        [
+          "B",
+          "forward"
+        ],
+        [
+          "C",
+          "backward"
+        ],
+        [
+          "A",
+          "forward"
+        ],
+        [
+          "R",
+          "forward"
+        ]
+      ],
+      "ground_truth": [
+        [
+          "B",
+          "backward"
+        ],
+        [
+          "R",
+          "backward"
+        ]
+      ],
+      "exact_match": false,
+      "elapsed_seconds": 675.5,
+      "prefix_match_length": 0,
+      "predicted_length": 4,
+      "ground_truth_length": 2
+    }
+  },
+  "summary": {
+    "total": 50,
+    "correct": 25,
+    "accuracy": 0.5
+  }
+}

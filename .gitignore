@@ -1,0 +1,15 @@
+.env
+2claude_set.sh
+3claude_set.sh
+claude_set.sh
+run_test.sh
+test_api.py
+test_generated_image.png
+test_image_response.json
+.claude/
+benchmarks/
+logs/
+eval/logs/
+eval/logs_v2/
+eval/results/
+eval/result_v2/

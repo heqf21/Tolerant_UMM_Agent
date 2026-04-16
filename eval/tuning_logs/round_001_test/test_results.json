@@ -1,0 +1,20 @@
+{
+  "round": 1,
+  "timestamp": "2026-04-13T08:31:52.635428",
+  "config": {
+    "level": 2,
+    "puzzles_per_task": 1,
+    "model": "gemini-2.5-flash-image-preview",
+    "analysis_model": "gemini-3.1-pro-preview",
+    "seed": 42
+  },
+  "results": [
+    {
+      "task": "rushhour",
+      "puzzle_id": "puzzle_0019",
+      "puzzle_dir": "/home/user/workdir-wenhao/UMM Agent/eval/mentis-oculi/datasets/rushhour/output/level_02/puzzle_0019",
+      "log_dir": "eval/tuning_logs/round_001_test/rushhour_puzzle_0019/puzzle_0019",
+      "ground_truth": "[('A', 'backward'), ('R', 'forward')]"
+    }
+  ]
+}
